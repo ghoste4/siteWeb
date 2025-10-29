@@ -1,0 +1,112 @@
+# MyTravelStay – Projet de Programmation Web (2025)
+
+Ce site a été réalisé dans le cadre du cours de **Programmation Web** en licence 3 Informatique à l’Université Sorbonne Paris Nord, pendant l’année universitaire 2024-2025.
+
+- **Calugareanu Dan - 12014715**
+- **OBROU Adico - 12103045**
+- **Lamine Daffe -12010693**
+
+### Enseignants - Programmation Web 2025 
+
+- **Cours magistral (CM)** : M Sylvain Perifel
+- **Travaux dirigés (TD) - Groupe 3** : Mme Xiaotong Qian
+
+---
+
+## Description du notre site
+
+**MyTravelStay** est un site de réservation d’hôtels. Il permet aux utilisateurs de :
+
+- Voir une liste d'hôtels en France
+- Chercher une ville
+- Trier les résultats par prix (croissant/décroissant)
+- Voir les détails d’un hôtel (photo, description, prix, étoiles, commentaires)
+- Réserver une chambre en ligne
+- Créer un compte ou se connecter
+- Laisser un commentaire après connexion
+
+Le site est développé en **HTML, CSS, PHP** et utilise un peu de **JavaScript**.  
+Il fonctionne **sans base de données** : toutes les données sont enregistrées dans des fichiers `.php` ou `.txt`.
+
+---
+
+## Structure du projet
+
+```
+index.html                → page d’accueil
+/pages/                   → pages principales du site
+  hotels.php              → liste des hôtels
+  details.php             → détails d’un hôtel
+  reservation.php         → formulaire de réservation
+  confirmation.php        → page de confirmation
+  reservations.php        → voir les réservations
+  recherche.php           → résultats filtrés et triés
+/compte/                  → gestion du compte utilisateur
+  inscription.php         → création de compte
+  connexion.php           → connexion
+  deconnexion.php         → déconnexion
+  profil.php              → profil utilisateur
+/avis/                    → système de commentaires
+  ajouter_commentaire.php → enregistrement d’un commentaire
+/data/                    → fichiers de données
+  hotels_data.php         → données des hôtels
+  reservations_data.php   → réservations enregistrées
+  avis.txt                → commentaires enregistrés
+  users.php               → utilisateurs enregistrés
+/images/                  → logo et photos des hôtels
+style.css                 → styles du site
+script.js                 → scripts JavaScript simples
+```
+
+---
+
+## Pour lancer le projet en local
+
+1. Ouvrir un terminal et aller dans le dossier du projet :
+
+   ```bash
+   cd chemin/vers/le/projet
+   ```
+
+2. Lancer un serveur PHP avec la commande suivante :
+
+   ```bash
+   php -S localhost:8000
+   ```
+
+3. Ouvrir un navigateur web et accéder au site via :
+
+   ```
+   http://localhost:8000/index.html
+   ```
+
+---
+
+Merci d’avoir lu jusqu’au bout !  
+On espère que notre code vaut au moins une étoile… mais on vise les cinq comme nos hôtels ! ⭐⭐⭐⭐⭐
+Et on vous envoie un grand sourire :
+```
+                    *****************
+               ******               ******
+           ****                           ****
+        ****                                 ***
+      ***                                       ***
+     **           ***               ***           **
+   **           *******           *******          ***
+  **            *******           *******            **
+ **             *******           *******             **
+ **               ***               ***               **
+**                                                     **
+**       *                                     *       **
+**      **                                     **      **
+ **   ****                                     ****   **
+ **      **                                   **      **
+  **       ***                             ***       **
+   ***       ****                       ****       ***
+     **         ******             ******         **
+      ***            ***************            ***
+        ****                                 ****
+           ****                           ****
+               ******               ******
+                    *****************
+```
